@@ -1,0 +1,50 @@
+# Android / Gradle
+.gradle/
+.gradle_home/
+.DS_Store
+build/
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+lint.xml
+
+# Keys & secrets — NEVER commit
+*.jks
+*.keystore
+debug.keystore
+deploy_alpha.sh
+CLAUDE.md
+lllama_details.txt
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender binary / large outputs
+*.blend1
+*.blend
+output/
+
+# Large 3D assets (use Git LFS or external storage)
+app/src/main/assets/*.glb
+app/src/main/assets/cc5/
+app/src/main/assets/organ/
+app/src/main/assets/*.gltf
+.DS_Store
+
+# Logs & temp
+*.log
+build_log.txt
+crash_log.txt
+logcat_full.txt
+transcript.txt
